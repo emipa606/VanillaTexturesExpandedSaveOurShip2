@@ -1,4 +1,7 @@
 # Changelog for VanillaTexturesExpandedSaveOurShip2
 
+1.6.1 - Last update of the AssetBundle version of the mod
+
+
 1.6.0 - First publish
 
