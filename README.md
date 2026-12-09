@@ -4,17 +4,12 @@
 
 Update of Oskar Potocki, ISOREX, xrushha, Buns Buns Cat, Sam_Buchers mod https://steamcommunity.com/sharedfiles/filedetails/?id=2805433179
 
-- Added child spacesuit and prestige heavy spacesuit
+**The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance**.
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the previous version of this mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=3670142148).
 
 ![Image](https://img.litet.net/logos/Notice.png)
 	
 ![Image](https://img.litet.net/logos/OriginalDescription.png)
-
-[![Image](https://img.litet.net/m7knAau.png)](https://www.patreon.com/oskarpotocki)
-
-![Image](https://img.litet.net/p7Fv1Z6.gif)
-
-![Image](https://img.litet.net/Ljrc02E.png)
 
 ![Image](https://img.litet.net/8VZoAgi.png)
 
@@ -124,4 +119,4 @@ Save Our Ship 2 by Radian Helix Media.
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
-
+  | spacesuit textures, xrushha
